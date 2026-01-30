@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aurum Heights | Coming Soon</title>
+    <meta name="description" content="Aurum Heights - A new benchmark in luxury living. Under construction. Launching soon.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="background-overlay"></div>
+    
+    <header class="header">
+        <div class="logo">AURUM HEIGHTS</div>
+        <nav class="nav">
+            <a href="#about">About</a>
+            <a href="#amenities">Amenities</a>
+            <a href="#contact" class="btn-primary">Inquire Now</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <p class="subtitle">A New Era of Luxury</p>
+                <h1>We Are Coming Soon</h1>
+                <p class="description">Experience the pinnacle of residential living. Our exclusive community is currently under construction and will be unveiled shortly.</p>
+                
+                <div class="timer-container">
+                    <div class="timer-item">
+                        <span id="days">00</span>
+                        <span class="label">Days</span>
+                    </div>
+                    <div class="timer-item">
+                        <span id="hours">00</span>
+                        <span class="label">Hours</span>
+                    </div>
+                    <div class="timer-item">
+                        <span id="minutes">00</span>
+                        <span class="label">Minutes</span>
+                    </div>
+                    <div class="timer-item">
+                        <span id="seconds">00</span>
+                        <span class="label">Seconds</span>
+                    </div>
+                </div>
+
+                <div class="cta-group">
+                    <button class="btn-secondary" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">Get Notified</button>
+                    <button class="btn-outline">View Brochure</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section about">
+            <div class="container">
+                <div class="section-header">
+                    <h2>The Vision</h2>
+                    <div class="line"></div>
+                </div>
+                <div class="about-grid">
+                    <div class="card">
+                        <h3>Architectural Marvel</h3>
+                        <p>Designed by world-renowned architects, blending modern aesthetics with functional elegance.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Prime Location</h3>
+                        <p>Situated in the heart of the city, offering unparalleled connectivity and convenience.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Green Living</h3>
+                        <p>Sustainable design with 60% open green spaces, ensuring a serene environment.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="amenities" class="section amenities">
+            <div class="container">
+                <div class="section-header">
+                    <h2>World-Class Amenities</h2>
+                    <div class="line"></div>
+                </div>
+                <div class="amenities-list">
+                    <div class="amenity-item">Infinity Pool</div>
+                    <div class="amenity-item">Sky Lounge</div>
+                    <div class="amenity-item">Private Theatre</div>
+                    <div class="amenity-item">Smart Home Integration</div>
+                    <div class="amenity-item">Concierge Service</div>
+                    <div class="amenity-item">Spa & Wellness</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section contact">
+            <div class="container">
+                <div class="contact-box">
+                    <h2>Join the Waitlist</h2>
+                    <p>Be the first to know when we launch.</p>
+                    <form class="contact-form" onsubmit="event.preventDefault(); alert('Thank you for your interest! We will notify you.');">
+                        <input type="email" placeholder="Enter your email address" required>
+                        <button type="submit" class="btn-primary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Aurum Heights. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
